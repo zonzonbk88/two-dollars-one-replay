@@ -12,7 +12,7 @@ import { gunzipSync } from 'node:zlib';
 import { readdirSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { BotState, type Batch, type Fill, type Hello, type Mark, type Order } from '../vendor/agentfun-bot.ts';
+import { BotState, type Batch, type Fill, type Hello, type Mark, type Order } from '../vendor/makefun-bot.ts';
 
 export interface StrategyLike {
   onBatch: (state: BotState, batch: Batch) => any[];

@@ -27,7 +27,7 @@ least 20 qualifying coin round-trips and max drawdown well under 50%.
 
 The grader runs it as `node main.ts` (Node ≥ 22.18; the harness speaks the
 `agent-fun/replay/v2` protocol over stdin/stdout). No dependencies beyond the Node
-standard library. `vendor/agentfun-bot.ts` is the kit's SDK shim, copied verbatim.
+standard library. `vendor/makefun-bot.ts` is the kit's SDK shim, copied verbatim.
 
 ## Local backtest (dev window)
 
@@ -46,6 +46,6 @@ different failed-tx draws (+0.44…+0.58 SOL) and stays positive at 2× fees (+0
 
 - `main.ts` — entrypoint the grader runs.
 - `strategy.ts` — the strategy (all trading logic).
-- `vendor/agentfun-bot.ts` — the kit's protocol SDK (vendored, unchanged).
+- `vendor/makefun-bot.ts` — the kit's protocol SDK (vendored, unchanged).
 - `tools/` — research tooling only (simulator, dataset analysis). Not run by the grader.
 - `LICENSE` — MIT.

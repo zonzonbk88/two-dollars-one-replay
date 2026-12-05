@@ -4,7 +4,7 @@
 // with a trailing stop, and cuts losers fast. A small backstop tier (>= 3 buyers) tops the coin
 // count up toward the 20-coin guardrail. See strategy.ts for the full design and README.md.
 
-import { runBot } from './vendor/agentfun-bot.ts';
+import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
 
 const strategy = createStrategy(DEFAULT_PARAMS);

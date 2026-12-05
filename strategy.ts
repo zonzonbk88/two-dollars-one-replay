@@ -26,7 +26,7 @@
 // Deterministic by construction: no clock, no randomness, no I/O; iteration only over
 // insertion-ordered maps fed by the batch stream.
 
-import { BPS, type Batch, type BotState, type OrderInput, type Pubkey } from './vendor/agentfun-bot.ts';
+import { BPS, type Batch, type BotState, type OrderInput, type Pubkey } from './vendor/makefun-bot.ts';
 
 export interface Params {
   /** Youngest/oldest age (slots since create) at which a coin may be bought. */
