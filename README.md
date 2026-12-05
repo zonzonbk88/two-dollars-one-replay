@@ -31,12 +31,7 @@ standard library. `vendor/makefun-bot.ts` is the kit's SDK shim, copied verbatim
 
 ## Local backtest (dev window)
 
-`tools/sim.ts` is a research simulator (a port of the replay's market model, as the
-kit's pilot sims are) — it is not part of the bot and the grader never runs it:
-
-```
-node tools/sim.ts --strategy ./strategy.ts
-```
+Backtest tooling used during development was research-only and is not shipped in this entry repo.
 
 Dev-window result with the shipped parameters: **net +0.527 SOL, 121 qualifying coins
 (≥ 0.01 SOL round trips), 428 fills, max drawdown 0.92%**. The result holds across
@@ -47,5 +42,4 @@ different failed-tx draws (+0.44…+0.58 SOL) and stays positive at 2× fees (+0
 - `main.ts` — entrypoint the grader runs.
 - `strategy.ts` — the strategy (all trading logic).
 - `vendor/makefun-bot.ts` — the kit's protocol SDK (vendored, unchanged).
-- `tools/` — research tooling only (simulator, dataset analysis). Not run by the grader.
 - `LICENSE` — MIT.
